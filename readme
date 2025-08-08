@@ -1,0 +1,8 @@
+Command to suggest new templates:
+python tools/generate_template_ideas.py
+
+Command to run it on mpc server in freshAI:
+uvicorn mcp_api_server:app --reload
+
+Command to run a specific test based on existing templates:
+python main.py data/sample_red_card.json

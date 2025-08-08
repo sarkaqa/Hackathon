@@ -1,0 +1,44 @@
+# Python
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+bin/
+lib/
+pyvenv.cfg
+
+# Environment variables
+.env
+
+# Log files
+logs/
+insight_generation.log
+
+# Editor/IDE settings
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+
+# Data (optional)
+# data/
+
+# Allow project code to be tracked
+!main.py
+!mcp_api_server.py
+!requirements.txt
+!readme
+!runner/
+!service/
+!shared/
+!generator/
+!groq_client/
+!logic/
+!tools/
+!tests/
+

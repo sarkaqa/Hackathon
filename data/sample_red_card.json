@@ -1,0 +1,10 @@
+{
+  "teamName": "Chelsea",
+  "dismissedPlayerName": ["M. Gusto"],
+  "teamRedCards": 1,
+  "opponentTeamName": "Aston Villa",
+  "teamScore": 0,
+  "opponentScore": 0,
+  "style": "groq"
+}
+
